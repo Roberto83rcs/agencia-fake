@@ -1,0 +1,63 @@
+/* ===== RESPONSIVIDADE ===== */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .menu {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .headline {
+    flex: 100%;
+    margin: 20px;
+    text-align: center;
+  }
+
+  .img-headline {
+    flex: 100%;
+    margin: 20px 0;
+  }
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+  .menu a {
+    display: block;
+    padding: 10px;
+    font-size: 18px;
+  }
+
+  .headline h2 {
+    font-size: 28px;
+    letter-spacing: 5px;
+  }
+
+  .headline p {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .whats img {
+    width: 50px; /* menor no celular */
+  }
+
+  .whats {
+    bottom: 15px;
+    right: 15px;
+  }
+}

@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  flex-flow: row wrap;
+  height: 100px;
+  background: white;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+}
+.logo {
+  flex: 20%;
+  margin-left: 10%;
+  text-align: left;
+}
+.logo h1 {
+  font-family: "Lobster", cursive;
+  color: #180f4a;
+  font-size: 34px;
+}
+.menu {
+  flex: 70%;
+  text-align: right;
+  padding: 20px;
+}
+.menu a {
+  color: #180f4a;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 20px 16px;
+}
+.menu a:hover {
+  color: #ff2978;
+  border-top: 4px solid #180f4a;
+}
+#botao {
+  background: #180f4a;
+  padding: 10px 25px;
+  color: white;
+  border-radius: 5px;
+  margin-right: 10%;
+  margin-left: 5px;
+}
+#botao:hover {
+  border: none;
+  background: #ff2978;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 50px 0;
+  padding-top: 100px;
+}
+.headline {
+  flex: 40%;
+  margin-left: 10%;
+}
+.headline h2 {
+  font-weight: 900;
+  font-size: 20px;
+  color: #180f4a;
+  margin: 0;
+}
+.headline p {
+  color: black;
+  text-align: left;
+  margin: 15px 0;
+}
+.contact-btn {
+  display: inline-block;
+  background: #ff2978;
+  padding: 15px 25px;
+  color: white;
+  text-transform: uppercase;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.contact-btn:hover {
+  background: #180f4a;
+}
+.img-headline {
+  margin-right: 10%;
+  flex: 40%;
+  text-align: center;
+}
+
+/* Section Serviços */
+section {
+  display: block;
+  margin-top: 80px;
+  margin-left: 5%;
+  margin-right: 5%;
+  padding: 5%;
+  text-align: center;
+  /* width: 90%; */
+}
+section h2 {
+  width: 100%;
+  font-size: 40px;
+  margin-bottom: 30px;
+  font-family: "Lobster", cursive;
+  font-weight: bold;
+  color: #180f4a;
+}
+.servicos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border: 1px solid #ff2978;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.texto-oculto {
+  display: none;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card img {
+  width: 80px;
+  margin-bottom: 15px;
+}
+.card h3 {
+  margin-bottom: 10px;
+  color: #180f4a;
+}
+.card p {
+  color: gray;
+  font-size: 14px;
+  text-align: justify;
+}
+.card:hover {
+  background: #ff2978;
+  color: white;
+  padding: 40px;
+}
+.card:hover img {
+  display: none;
+}
+.card:hover .card-text {
+  display: none;
+}
+.card:hover .texto-oculto {
+  display: block;
+}
+footer {
+  margin-top: 100px;
+  height: 400px;
+  background-image: linear-gradient(180deg, #180f4a, #090422, black);
+  text-align: center;
+  border-top: 5px solid #ff2978;
+}
+.logo-rodape {
+  padding: 100px;
+}
+.agencia {
+  font-family: "Lobster", cursive;
+  color: white;
+  font-size: 34px;
+}
+.whats {
+  position: fixed;
+  bottom: 5px;
+  right: 5px;
+}
